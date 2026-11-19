@@ -8,16 +8,16 @@ Room is a persistence library that provides an abstraction layer over SQLite to 
 
 ### Dependency Versions:
 ```kotlin
-val room_version = "2.8.4"
+val room_version = "3.0.3"
 ```
 
 ### Dependencies:
 ```kotlin
 // Room runtime
-implementation("androidx.room:room-runtime:$room_version")
+implementation("androidx.room3:room3-runtime:$room_version")
 
 // Annotation Processor for Room (Java)
-annotationProcessor("androidx.room:room-compiler:$room_version")
+annotationProcessor("androidx.room3:room3-compiler:$room_version")
 
 // Kotlin Annotation Processing Tool (kapt)
 kapt("androidx.room:room-compiler:$room_version")
