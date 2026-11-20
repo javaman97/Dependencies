@@ -26,7 +26,7 @@ kapt("androidx.room:room-compiler:$room_version")
 ksp("androidx.room:room-compiler:$room_version")
 
 // Optional - Paging 3 Integration
-implementation("androidx.room:room-paging:$room_version")
+implementation("androidx.room:room-paging:3.5.3")
 ```
 
 ### Notes:
