@@ -106,7 +106,7 @@ implementation("io.coil-kt.coil3:coil-network-okhttp:3.6.3")
 
 GLIDE :
 ```kotlin
- implementation 'com.github.bumptech.glide:glide:4.16.0'
+ implementation 'com.github.bumptech.glide:glide:5.0.10'
 ```
 
 VOLLEY :
